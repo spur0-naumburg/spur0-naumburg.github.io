@@ -24,4 +24,4 @@ Das Spur0 Team Naumburg ist Teil des MEC Apolda am Standort Naumburg, Kroppental
 
 # * Nächste Ausstellung am **27.03.2027**
 
-![Bahn1](/images/03-2027.jpg){ width=25% }
+![Bahn1](/images/03-2027.jpg){ width=50% }
