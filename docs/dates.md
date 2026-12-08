@@ -13,7 +13,7 @@ hide:
 * Längere Öffnungszeiten und andere Tage bitte anfragen.
 * Nächste Ausstellung am **27.03.2027**
 
-![Bahn1](/images/03-2027.jpg){ width=25% }
+![Bahn1](/images/03.2027.jpg){ width=25% }
 
 !!! Info
     Für unsere großen Aufgaben suche wir noch Mitstreiter, gerne auch Spur0-Anfänger
