@@ -22,7 +22,8 @@ Das Spur0 Team Naumburg ist Teil des MEC Apolda am Standort Naumburg, Kroppental
     06618 Naumburg
 </div>
 
-# Fahrplan 2027
+# Fahrplan 2027  
+
  ![Bahn1](/images/jahr2027.jpg ){ width=25% }
   
 
