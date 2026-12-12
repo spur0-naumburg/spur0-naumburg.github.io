@@ -16,4 +16,4 @@ hide:
 !!! Tip
     Neben der Regelspur wird es auch einen Schmalspurbereich geben.
 
-![Bahn3](/images/0m-1.jpg)
+![Bahn4](/images/0m-1.jpg)
